@@ -1,5 +1,5 @@
 # Heart Disease Prediction System
-
+**Live Demo:** [heart-disease-predictor-dk.streamlit.app](https://heart-disease-predictor-dk.streamlit.app)
 An end-to-end machine learning web application that predicts heart disease risk from clinical measurements, explains individual predictions using SHAP, and logs inference history to a local SQLite database.
 
 ## Project Architecture
